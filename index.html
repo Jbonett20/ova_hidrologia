@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVA - ESING - HIDROLOGIA</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intro.js@7.2.0/minified/introjs.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="./assets/dist/sass/animate.min.css">
+    <!-- Enlace de Font Awesome para los íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <!-- Logo como imagen -->
+        <div class="logo">
+            <img src="img/LogoHeader.png" alt="Logo" class="logo-img">
+        </div>
+        <div>
+            <p style="margin-top: 2%;">OVA: HIDROLOGIA</p>
+        </div>
+        <div>
+            <p style="margin-top: 2%;" id="NameUsr">BIENVENIDO</p>
+        </div>
+        <div class="logo_salir">
+            <!--   <img  src="assets/dist/images/usuario.png" alt="Usuario en Dimar Blackboard"> -->
+            <button class="boton" id="recursos-btn" style="min-width: 65px;" data-step="5"
+                data-intro="<p>Haz clic aquí para explorar más contenido útil.</p>
+                        <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">
+                Recursos
+            </button>
+            <button class="salir boton" id="SalirBtn">Salir</button>
+        </div>
+
+    </header>
+
+    <div class="main-content">
+        <div class="modulos">
+            <div class="modulo module" id="mod1" data-step="1"
+                data-intro="En esta parte encontrará el progreso de cada uno de los modulos de acuerdo con la diapositiva en la que estes
+            <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">
+                <div class="porcentaje-esfera" id="module_1">0%</div>
+                <p>Modulo 1</p>
+            </div>
+
+            <div class="barra-lateral" data-step="2"
+                data-intro="Por otro lado aqui podras encontrar el progreso general del curso
+        <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">
+                <div class="progreso">
+                    <div class="barra-llena avanceTotal">0%</div>
+
+                </div>
+                <p>Progreso Total</p>
+            </div>
+        </div>
+        <input type="hidden" name="finalizado" id="finalizado" value="NO">
+        <div class="class modulo1">
+            <div class="contenido">
+
+
+                <div class="info" id="conten_modulo1">
+                    <!-- Módulo 1 -->
+                    <div id="module_1" class="modul">
+                        <!-- Diapositiva 1 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_1">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Conceptos Fundamentales del ciclo hidrológico</h3><br>
+                            <p style="text-align: justify; font-size: 18px; padding: 2%;">
+                                La precipitación es el resultado de la condensación del vapor de agua en la atmósfera.
+                                Este proceso ocurre cuando el aire húmedo se enfría, alcanzando su punto de rocío. Las
+                                gotas de agua o cristales de hielo que se forman se vuelven lo suficientemente pesadas
+                                para caer hacia la superficie terrestre.
+                                <br><strong>Tipos de precipitación:</strong> Lluvia, nieve, granizo, rocío, escarcha.
+                                <br><strong>Factores que influyen:</strong> Temperatura, humedad, presión atmosférica,
+                                topografía.
+                                <br><strong>Importancia:</strong> Repone las reservas de agua en la superficie
+                                terrestre, alimenta ríos y lagos, y es esencial para la vida en el planeta.
+                            </p>
+                            <div style="text-align: center; padding-left: 5%;" class="responsive-image">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/precipitacion.png">
+                            </div>
+                            <p style="text-align: justify; font-size: 14px; padding: 2%;">
+                                El ciclo hidrológico es el proceso continuo de transformación y circulación del agua en
+                                la Tierra. Impulsado por la energía del Sol, el agua se evapora de los océanos, ríos y
+                                lagos, ascendiendo a la atmósfera. Al enfriarse, este vapor de agua se condensa formando
+                                nubes. Cuando las nubes se saturan, el agua cae nuevamente a la superficie terrestre en
+                                forma de precipitación (lluvia, nieve o granizo). Una vez en la superficie, el agua
+                                puede seguir diferentes caminos: puede evaporarse nuevamente, infiltrarse en el suelo
+                                alimentando las aguas subterráneas, o fluir superficialmente hacia ríos y lagos,
+                                regresando finalmente al océano. Es un ciclo sin fin que garantiza la disponibilidad de
+                                agua en nuestro planeta.
+                            </p>
+                        </div>
+
+                        <!-- Diapositiva 2 -->
+                        <div class="slide animate__animated animate__fadeInLeft" id="con_mod_1_2"
+                            style="display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Conceptos Fundamentales del ciclo hidrológico</h3><br>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Importancia:</strong> Es el primer paso del ciclo hidrológico y permite que el
+                                agua se mueva de la superficie terrestre a la atmósfera.
+                                <br><strong>Transpiración:</strong> La transpiración es el proceso por el cual las
+                                plantas liberan vapor de agua a través de pequeños poros en sus hojas llamados estomas.
+                                <br><strong>Función:</strong> Regula la temperatura de la planta y transporta nutrientes
+                                desde las raíces hasta las hojas.
+                                <br><strong>Importancia:</strong> Contribuye significativamente a la humedad
+                                atmosférica, especialmente en áreas con vegetación abundante.
+                            </p>
+                            <div style="text-align:center; margin-left: 10px;">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/precipitacion_2.png">
+                            </div>
+                            <p style="text-align: justify; font-size: 14px; padding: 1%;">
+                                <strong>Fig1.</strong> La precipitación es la caída de agua desde la atmósfera hacia
+                                la superficie terrestre. Esta puede presentarse en diversas formas,
+                                dependiendo de las condiciones atmosféricas. Los tipos más comunes de precipitación
+                                son:
+                                <br>
+                                <li style="text-align: justify; font-size: 14px; padding: 1%;">
+                                    <strong>Lluvia:</strong>Es la forma más conocida, donde el agua cae en gotas
+                                    líquidas. Puede variar en intensidad, desde una llovizna suave hasta fuertes
+                                    aguaceros.
+                                </li>
+                                <li style="text-align: justify; font-size: 14px; padding: 1%;">
+                                    <strong>Nieve:</strong>Se produce cuando el vapor de agua se congela
+                                    directamente en cristales de hielo al caer, formando copos.
+                                </li>
+                                <li style="text-align: justify; font-size: 14px; padding: 1%;">
+                                    <strong>Granizo:</strong>Son pequeñas bolas de hielo que se forman dentro de las
+                                    nubes por la congelación repetida de gotas de agua.
+                                </li>
+                                <li style="text-align: justify; font-size: 14px; padding: 1%;">
+                                    <strong>Aguanieve:</strong>Es una mezcla de lluvia y nieve, donde parte del agua
+                                    cae líquida y otra se congela al tocar el suelo.
+                                </li>
+                            </p>
+                        </div>
+
+                        <!-- Diapositiva 3 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_3" style="display: none;">
+                            <h2 class="titulo">Procesos Hidrológicos</h2><br>
+                            <h3>Escorrentía Superficial</h3><br>
+                            <p style="text-align: justify; font-size: 18px; padding: 2%;">
+                                La escorrentía superficial es el movimiento del agua sobre la superficie terrestre, una
+                                vez que la capacidad de infiltración del suelo ha sido superada. Este flujo es
+                                fundamental en el ciclo hidrológico, ya que regula la cantidad de agua que alimenta los
+                                cuerpos de agua.
+                            </p>
+                            <div style="text-align: center;">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/escorrentia.png">
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 4 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_4"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Procesos Hidrológicos en la Superficie y el Subsuelo</h3><br>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Escorrentía Superficial</strong>
+                                La escorrentía superficial es el movimiento del agua sobre la superficie terrestre, una
+                                vez que la capacidad de
+                                infiltración del suelo ha sido superada. Este flujo de agua es un componente fundamental
+                                del ciclo hidrológico y
+                                tiene implicaciones significativas en diversos procesos geomorfológicos, hidrológicos y
+                                ambientales.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Factores que afectan la escorrentía superficial:</strong><br>
+                                - Precipitación: Intensidad, duración y distribución espacial de las
+                                precipitaciones.<br>
+                                - Características del suelo: Textura, estructura, permeabilidad, contenido de humedad
+                                inicial.<br>
+                                - Cobertura vegetal: Tipo, densidad y estado de la vegetación.<br>
+                                - Topografía: Pendiente, longitud de la pendiente, forma del terreno.<br>
+                                - Urbanización: Presencia de superficies impermeables, sistemas de drenaje.
+                            </p>
+                            <div style="display: flex;">
+                                <div style="text-align: center; margin-left: 10px;">
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/evapotrans.png">
+                                    <p style="text-align: left; font-size: 14px; padding-top: 1%;">
+                                        <strong>Fig 6.</strong> La evapotranspiración es un proceso fundamental en el
+                                        ciclo hidrológico que
+                                        representa la pérdida de agua de una superficie, ya sea de suelo desnudo o
+                                        cubierta por vegetación, hacia
+                                        la atmósfera.
+                                    </p>
+                                </div>
+                                <div style="text-align: center; margin-left: 10px;">
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/filtrar.png">
+                                    <p style="text-align: left; font-size: 14px;">
+                                        <strong>La infiltración</strong> La infiltración es un proceso hidrológico
+                                        fundamental que consiste en la
+                                        entrada de agua desde la superficie terrestre hacia el interior del suelo. Este
+                                        proceso es de vital
+                                        importancia para el ciclo hidrológico, ya que determina la cantidad de agua que
+                                        se almacena en el suelo,
+                                        alimenta los acuíferos y regula el caudal de los ríos.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 5 -->
+                        <div class="slide animate__animated animate__fadeInLeft" id="con_mod_1_5"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Procesos Hidrológicos en la Superficie y el Subsuelo</h3><br>
+                            <p style="text-align: center; font-size: 18px; padding-left: 1%;">
+                                <strong>Métodos de cálculo de la escorrentía</strong>
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Métodos empíricos:</strong> Se basan en relaciones estadísticas entre la
+                                precipitación y la escorrentía,
+                                utilizando coeficientes de escorrentía. Ejemplos: Método del número de curva del SCS
+                                (Soil Conservation Service).
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Modelos conceptuales:</strong> Simulan los procesos hidrológicos de forma más
+                                detallada, considerando las
+                                características físicas de la cuenca. Ejemplos: Modelos hidrológicos distribuidos como
+                                HEC-HMS.
+                            </p>
+                            <div style="display: flex;">
+                                <div style="text-align: center; margin-left: 10px;">
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/escorrentia.png">
+                                    <p style="text-align: left; font-size: 14px; padding-top: 1%;">
+                                        <strong>Fig 7.</strong> La escorrentía es el flujo de agua que, debido a la
+                                        precipitación, no es absorbido
+                                        por el suelo y se desplaza sobre la superficie terrestre.
+                                    </p>
+                                </div>
+                                <div style="text-align: center; margin-left: 10px;">
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/almacenamiento.png">
+                                    <p style="text-align: left; font-size: 14px;">
+                                        <strong>Fig 8.</strong> El almacenamiento de agua es crucial para el
+                                        funcionamiento de los ecosistemas y
+                                        para satisfacer las necesidades humanas.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 6 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_6"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Procesos Hidrológicos en la Superficie y el Subsuelo</h3><br>
+                            <p style="text-align: center; font-size: 18px; padding-left: 1%;">
+                                <strong>Procesos de infiltración</strong>
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Infiltración inicial:</strong> Etapa en la que la tasa de infiltración es máxima
+                                y disminuye rápidamente
+                                a medida que se satura el suelo.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Infiltración constante:</strong> Etapa en la que la tasa de infiltración se
+                                mantiene constante hasta que
+                                el suelo alcanza su capacidad de campo.
+                            </p>
+                            <p style="text-align: center; font-size: 18px; padding-left: 1%;">
+                                <strong>Factores determinantes de la infiltración:</strong>
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Cobertura vegetal:</strong> La vegetación intercepta parte de la precipitación y
+                                aumenta la infiltración
+                                al mejorar la estructura del suelo.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Contenido de humedad inicial:</strong> Un suelo seco tiene mayor capacidad de
+                                infiltración que un suelo
+                                húmedo.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Compactación del suelo:</strong> La compactación reduce la porosidad y la
+                                permeabilidad del suelo.
+                            </p>
+                            <p style="text-align: center; font-size: 18px; padding-left: 1%;">
+                                <strong>Recarga de acuíferos:</strong>
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Precipitación directa:</strong> El agua de lluvia se infiltra directamente en el
+                                acuífero.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Recarga a través de ríos y lagos:</strong> El agua de los cuerpos superficiales
+                                se infiltra en el
+                                acuífero.
+                            </p>
+                        </div>
+
+                        <!-- Diapositiva 7 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_7"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Procesos Hidrológicos en la Superficie y el Subsuelo</h3><br>
+                            <p style="text-align: center; font-size: 18px; padding-left: 1%;">
+                                <strong>Flujo en acuíferos</strong>
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Ley de Darcy:</strong> Describe el movimiento del agua en un medio poroso.
+                                Factores que afectan el flujo: Permeabilidad del acuífero, pendiente hidráulica,
+                                características del acuífero. Extracción de agua de acuíferos:
+                                Pozos: Se utilizan para extraer agua de los acuíferos.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Sobreexplotación:</strong> La extracción excesiva de agua puede causar la
+                                disminución del nivel freático
+                                y la salinización de los acuíferos.
+                            </p>
+                            <div style="text-align: center; margin-left: 10px;">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/cn.png">
+                                <p style="text-align: left; font-size: 14px; padding-top: 1%;">
+                                    <strong>Fig 9.</strong> El método del número de curva (CN) es una herramienta
+                                    ampliamente utilizada en
+                                    hidrología para estimar la escorrentía superficial generada por una tormenta en una
+                                    cuenca hidrográfica.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 8 -->
+                        <div class="slide animate__animated animate__fadeInLeft" id="con_mod_1_8"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Procesos Hidrológicos en la Superficie y el Subsuelo</h3><br>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Actividad:</strong> Análisis de datos de infiltración y escorrentía.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Ejemplo:</strong> Se dispone de una serie de datos de precipitación, escorrentía
+                                y características del
+                                suelo para una cuenca hidrográfica. Se pide:
+                            </p>
+                            <ul style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                <li>Calcular el coeficiente de escorrentía utilizando el método del número de curva del
+                                    SCS.</li>
+                                <li>Analizar la relación entre la precipitación y la escorrentía.</li>
+                                <li>Evaluar el impacto de diferentes tipos de suelo en la infiltración y la escorrentía.
+                                </li>
+                                <li>Proponer medidas para reducir la escorrentía y aumentar la infiltración en la
+                                    cuenca.</li>
+                            </ul>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Herramientas:</strong> Hojas de cálculo (Excel), software estadístico (SPSS, R),
+                                modelos hidrológicos
+                                (HEC-HMS).
+                            </p>
+                        </div>
+
+                        <!-- Diapositiva 9 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_9"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Procesos Hidrológicos en la Superficie y el Subsuelo</h3><br>
+                            <p style="text-align: center; font-size: 18px; padding-left: 1%;">
+                                <strong>Aplicaciones del Ciclo Hidrológico en Ingeniería Civil</strong>
+                                Uso del ciclo hidrológico en el diseño de obras hidráulicas, como presas, canales y
+                                sistemas de drenaje.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Análisis hidrológico de cuencas:</strong> Introducción al cálculo de hidrogramas
+                                y caudales de diseño.
+                                Impactos del cambio climático en el ciclo hidrológico y su implicación en proyectos de
+                                ingeniería.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Actividad:</strong> Estudio de caso sobre el diseño de un sistema de drenaje
+                                basado en datos
+                                hidrológicos.
+                            </p>
+                            <div style="display: flex; gap: 20px;">
+                                <div style="text-align: center; margin-left: 10px;">
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/cataratas.png">
+                                </div>
+                                <div style="text-align: center; margin-left: 10px;">
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/diseños.png">
+                                    <p style="text-align: center; font-size: 14px;">
+                                        <strong>Fig 10.</strong> Diseños de obras hidráulicas.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 10 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_10"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2>¡Felicidades!</h2>
+                            <h3 class="titulo">¡Has completado este módulo!</h3>
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s; text-align: justify; font-size: 18px; padding: 2%;">
+                                <strong>¡Gran trabajo!</strong> Has dado un paso importante en tu aprendizaje. Este
+                                logro es un reflejo de tu
+                                dedicación y esfuerzo. Continúa avanzando y sigue alcanzando tus metas. Recuerda que
+                                cada paso que das te lleva
+                                más cerca de tus sueños. ¡El éxito está a tu alcance!
+                            </p>
+                            <div class="animate__animated animate__wobble"
+                                style="animation-duration: 0.5s; text-align: center;">
+                                <img src="assets/dist/images/chulo.jpg" alt="Felicidades"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+                    </div>
+                    <!-- Botones de navegación -->
+                    <div class="nav-buttons">
+                        <button class="nav-button back" onclick="cambiarDiapositiva('module_1', -1)" data-step="3"
+                            data-intro="Cuenta con botones para interactuar con las diapostivas, Regresa al paso anterior para revisar.
+                        <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">Anterior</button>
+                        <button id="siguente1" class="nav-button next" onclick="cambiarDiapositiva('module_1', 1)"
+                            data-step="4"
+                            data-intro="Continúa al siguiente paso para avanzar.
+                            <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">Siguiente</button>
+                    </div>
+                </div>
+
+                <div class="info" id="conten_modulo2" style="display:none;">
+                    <!-- Módulo 1 -->
+                    <div id="module_2" class="modul">
+                        <!-- Diapositiva 1 -->
+                        <div id="con_mod_2_1">
+
+
+                        </div>
+
+                        <!-- Diapositiva 2 -->
+                        <div id="con_mod_2_2" style="display:none;">
+
+                        </div>
+
+                        <!-- Diapositiva 3 -->
+                        <div id="con_mod_2_3" style="display:none;">
+
+                        </div>
+                        <!-- diapositiva 4 -->
+                        <div id="con_mod_2_4" style="display:none;">
+
+                        </div>
+                        <!-- diapositiva 5 -->
+                        <div id="con_mod_2_5" style="display:none;">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botones de navegación -->
+            <!--        <div class="nav-buttons">
+                        <button id="modulo1" class="nav-button next" onclick="iniciarModulo('module_1')">Modulo
+                            1</button>
+                        <button id="atras2" class="nav-button back" onclick="cambiarDiapositiva2('module_2', -1)"
+                            style="display:none;">Anterior</button>
+                        <button id="siguente2" class="nav-button next"
+                            onclick="cambiarDiapositiva2('module_2', 1)">Siguiente</button>
+                        <button id="modulo3" class="nav-button next" onclick="iniciarModulo3('module_3')"
+                            style="display:none;">Modulo 3</button>
+
+                    </div> -->
+        </div>
+        <div class="info" id="conten_modulo3" style="display:none;">
+            <!-- Módulo 1 -->
+            <div id="module_3" class="modul">
+                <!-- Diapositiva 1 -->
+                <div id="con_mod_3_1">
+
+                </div>
+            </div>
+
+            <!-- Diapositiva 2 -->
+            <div id="con_mod_3_2" style="display:none;">
+
+
+            </div>
+
+            <!-- Diapositiva 3 -->
+            <div id="con_mod_3_3" style="display:none;">
+
+            </div>
+            <!-- Diapositiva 4 -->
+            <div id="con_mod_3_4" style="display:none;">
+
+            </div>
+
+
+        </div>
+        <!-- Botones de navegación -->
+        <!--        <div class="nav-buttons">
+                        <button id="btn_3" class="nav-button next" onclick="iniciarModulo2('module_2' , 0)">Modulo
+                            2</button>
+                        <button id="atras3" class="nav-button back" onclick="cambiarDiapositiva3('module_3', -1)"
+                            style="display:none;">Anterior</button>
+                        <button id="siguente3" class="nav-button next"
+                            onclick="cambiarDiapositiva3('module_3', 1)">Siguiente</button>
+
+                    </div> -->
+
+    </div>
+    </div>
+    </div>
+
+    </div>
+
+  <!-- Modal -->
+  <div id="recursos-modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <div class="contenido-modal">
+            <div class="section">
+                <h2 style="color:#7d1541;">DECANO DE LA ESCUELA DE INGENIEROS Y OFICIAL DE EDUCACIÓN SUPERIOR</h2>
+                <div style="display: flex; align-items: center;" class="section_modal">
+                    <img class="imgmod" src="assets/dist/images/MayorJudyAndreaVaquiro.PNG"
+                    alt="Imagen Descriptiva" style="cursor: pointer; width: 80%; max-width: 300px;"
+                    id="imagen-video-1">
+                    <div class="txtmod">
+                        <h3 style="margin-left: 20px;">MY Judy Andrea Vaquiro Horta</h3>
+                        <p style="margin-left: 20px;">
+                            En la Escuela de Ingenieros, nuestro propósito es formar profesionales de alto
+                            rendimiento
+                            en ingeniería civil, con una sólida base académica, ética y técnica que les permita
+                            enfrentar
+                            y resolver los desafíos que se les presenten. Desde la dirección de esta escuela, me he
+                            enfocado
+                            en construir un modelo educativo integral que garantice tanto el desarrollo de
+                            habilidades técnicas
+                            como el fortalecimiento de valores.
+                        </p>
+                    </div>
+                
+                </div>
+            </div>
+            <div class="section" style="margin-top: 20px;">
+                <h2 style="color: #7d1541;">ASESOR DE COMANDO DE LA ESCUELA DE INGENIEROS MILITARES</h2>
+                <div style="display: flex; align-items: center;" class="section_modal">
+                    <img class="imgmod" src="assets/dist/images/SM.GERARDOVELASCO.PNG" alt="Otra Imagen"
+                    style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-2">
+                    <div class="txtmod">
+                        <h3 style="margin-left: 20px;">SM Gerardo Velasco Molano</h3>
+                        <p style="margin-left: 20px;">
+                            Mi rol como Asesor de Comando implica ser la voz de los Suboficiales y Soldados, y
+                            asegurar
+                            que sus necesidades y aspiraciones sean escuchadas y atendidas. A través de mis
+                            funciones,
+                            busco construir un ambiente de respeto, profesionalismo y apoyo, en sintonía con los
+                            objetivos
+                            de nuestro Ejército Nacional.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="section" style="margin-top: 20px;">
+                <h2 style="color: #7d1541;">DIRECTOR DE LA ESCUELA DE INGENIEROS MILITARES</h2>
+                <div style="display: flex; align-items: center;" class="section_modal">
+                    <img class="imgmod" src="assets/dist/images/CoronelIBanez.PNG" alt="Otra Imagen"
+                    style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-3">
+                    <div class="txtmod">
+                        <h3 style="margin-left: 20px;">TC Norbey Roberto Ibáñez Rodríguez</h3>
+                        <p style="margin-left: 20px;">
+                            Como director, mi propósito es orientar todos los esfuerzos de nuestra unidad conforme a
+                            las estrategias de formación de la Escuela, asegurando que cada proceso y acción
+                            contribuya al cumplimiento de los objetivos institucionales. En la Escuela de Ingenieros
+                            Militares, trabajamos con firmeza y dedicación para garantizar el desarrollo profesional
+                            y operativo de nuestro personal
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="section" style="margin-top: 20px;">
+                <h2 style="color: #7d1541;">SECRETARIO ACADÉMICO</h2>
+                <div style="display: flex; align-items: center;" class="section_modal">
+                    <img class="imgmod" src="assets/dist/images/TenienteUpegui.PNG" alt="Otra Imagen"
+                    style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-4">
+                    <div class="txtmod">
+                        <h3 style="margin-left: 20px;">TE Geider Johann Upegui</h3>
+                        <p style="margin-left: 20px;">
+                            Como notario designado por el Consejo Académico y cuyo nombramiento debe ser notificado
+                            al ICFES, mi propósito es asegurar la correcta validación de certificados de estudio,
+                            diplomas y constancias, manteniendo al día la base de datos académica y documental de
+                            nuestra institución
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="section" style="margin-top: 20px;">
+                <h2 style="color: #7d1541;">DIRECTORA DEL PROGRAMA DE INGENIERÍA CIVIL A DISTANCIA</h2>
+                <div style="display: flex; align-items: center;" class="section_modal">
+                    <img class="imgmod" src="assets/dist/images/DraLucelly.PNG" alt="Otra Imagen"
+                    style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-5">
+                    <div class="txtmod">
+                        <h3 style="margin-left: 20px;">Dra Lucelly Elvira Cuadro Benavides</h3>
+                        <p style="margin-left: 20px;">
+                            Mi propósito como directora de este programa es liderar un modelo académico que combine
+                            excelencia en la enseñanza y pertinencia en el ámbito profesional. Nuestra misión es
+                            proporcionar una formación de calidad que prepare a los estudiantes para enfrentar los
+                            desafíos de la ingeniería civil en contextos tanto militares como civiles, siempre
+                            adaptándonos a los avances tecnológicos y las necesidades del mercado
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div id="video-modal" class="modal" style="display: none;">
+        <div class="modal-content" style="width: 100%; max-width: 665px;">
+            <span class="close-video">&times;</span>
+            <video id="video-player" controls style="width: 100%;">
+                <source id="video-source" src="" type="video/mp4">
+                Tu navegador no soporta la reproducción de video.
+            </video>
+        </div>
+    </div>
+
+    <script>
+        // Elementos de la modal y videos
+        const videoModal = document.getElementById('video-modal');
+        const videoPlayer = document.getElementById('video-player');
+        const closeVideo = document.querySelector('.close-video');
+
+        // Rutas de los videos
+        const videos = {
+            'imagen-video-1': 'assets/dist/images/MayorJudyAndreaVaquiro.mp4',
+            'imagen-video-2': 'assets/dist/images/SM.GERARDOVELASCO.mp4',
+            'imagen-video-3': 'assets/dist/images/CoronelIBanez.mp4',
+            'imagen-video-4': 'assets/dist/images/TenienteUpegui.mp4',
+            'imagen-video-5': 'assets/dist/images/DraLucelly.mp4',
+
+        };
+        // Abrir modal de video correspondiente
+        document.querySelectorAll('img[id^="imagen-video"]').forEach(img => {
+            img.addEventListener('click', () => {
+                const videoSrc = videos[img.id];
+                if (videoSrc) {
+                    videoPlayer.src = videoSrc;
+                    videoPlayer.play();
+                    videoModal.style.display = 'block';
+                }
+            });
+        });
+
+        // Cerrar modal y pausar video
+        closeVideo.addEventListener('click', () => {
+            videoModal.style.display = 'none';
+            videoPlayer.pause();
+            videoPlayer.currentTime = 0;
+        });
+
+        // Cerrar modal cuando se hace clic fuera del contenido
+        window.addEventListener('click', (event) => {
+            if (event.target === videoModal) {
+                videoModal.style.display = 'none';
+                videoPlayer.pause();
+                videoPlayer.currentTime = 0;
+            }
+        });
+    </script>
+      <footer>
+
+      <div class="footer-content">
+            <div class="audio-player">
+                <audio id="audio_intro" src="assets/dist/audios/intro.mp3"></audio>
+                <audio id="audio" src="assets/dist/audios/con_mod_1_1.mp3"></audio>
+
+                <!-- Botón con play/pausa y control de velocidad adentro -->
+                <button id="btn_intro">
+                    <span class="button-text">Introducción</span>
+                    <i class="fas fa-play"></i>
+
+                    <!-- Mini botón de velocidad -->
+                    <span id="btn_speed" class="speed-control">1x</span>
+                </button>
+
+
+                <button id="play-pause-btn">
+                    <span class="button-text">Iniciar Audio</span>
+                    <i class="fas fa-play"></i>
+                    <!-- Mini botón velocidad -->
+                    <span id="btn_speed_player" class="speed-control">1x</span>
+                </button>
+
+            </div>
+        </div>
+    
+        <div class="footer-content" data-step="6" data-intro="O puedes vistarnos en nuestras redes sociales">
+            <a href="https://facebook.com" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://spotify.com" target="_blank" class="social-icon"><i class="fab fa-spotify"></i></a>
+            <a href="https://tiktok.com" target="_blank" class="social-icon"><i class="fab fa-tiktok"></i></a>
+        </div>
+    </footer>
+    <script>
+        // Obtener el modal
+        var modal = document.getElementById("recursos-modal");
+
+        // Obtener el botón que abre el modal
+        var btn = document.getElementById("recursos-btn");
+
+        // Obtener el elemento <span> que cierra la modal
+        var span = document.getElementsByClassName("close")[0];
+
+        // Cuando el usuario hace clic en el botón, abrir la modal
+        btn.onclick = function () {
+            modal.style.display = "block";
+        }
+
+        // Cuando el usuario hace clic en <span> (x), cerrar la modal
+        span.onclick = function () {
+            modal.style.display = "none";
+        }
+
+        // Cuando el usuario hace clic en cualquier parte fuera de la modal, cerrarla
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/intro.js/minified/intro.min.js"></script>
+    <script src="app.js"></script>
+    <script src="SCORM_API_wrapper.js"></script>
+    <script src="scorm.js"></script>
+</body>
+
+</html>
